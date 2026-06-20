@@ -24,21 +24,6 @@ A normal smart contract can hold a deposit and release it on a timer, but it
 **cannot look at two photos of a lens and decide whether the new scratch is
 real damage or just wear**. That judgment is irreducibly subjective.
 
-## Why GenLayer is required
-
-GenLayer validators run vision-capable LLMs and reach **consensus on
-subjective outcomes**. DepositGuard puts exactly one decision on-chain — the
-part that needs neutral, verifiable judgment:
-
-> Given the before and after photos, is the item damaged beyond normal wear,
-> and what fraction of the deposit is a fair deduction?
-
-Each validator independently renders both photos in a headless browser,
-inspects them with a vision model, and votes. They agree only when the **damage
-verdict matches exactly** and the **deduction is within a bounded tolerance**.
-Everything that moves money is plain deterministic code that runs *after*
-consensus is reached. No oracle, no centralized backend, no trusted operator.
-
 ## How it works
 
 1. **Agree on terms.** The lender opens an agreement naming the renter, the
