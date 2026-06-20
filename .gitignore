@@ -1,0 +1,24 @@
+# dependencies
+node_modules/
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# build output
+dist/
+build/
+*.tsbuildinfo
+
+# python
+.venv*/
+__pycache__/
+*.pyc
+
+# test artifacts
+artifacts/
+
+# logs / os
+*.log
+.DS_Store
