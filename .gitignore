@@ -11,6 +11,11 @@ dist/
 build/
 *.tsbuildinfo
 
+# The frontend lockfile is intentionally not committed: Privy pulls a large
+# optional @solana/* peer graph that npm cannot lock consistently for `npm ci`.
+# Cloudflare Pages installs with `npm install` instead.
+frontend/package-lock.json
+
 # python
 .venv*/
 __pycache__/

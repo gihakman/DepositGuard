@@ -157,7 +157,7 @@ Fund a Bradbury account at https://testnet-faucet.genlayer.foundation.
 - **Root directory:** `frontend`
 - **Build command:** `npm run build`
 - **Output directory:** `dist`
-- **Environment variables:** `NODE_VERSION=20`, `VITE_PRIVY_APP_ID`,
+- **Environment variables:** `NODE_VERSION=22`, `VITE_PRIVY_APP_ID`,
   `VITE_CONTRACT_ADDRESS`
 
 After the first deploy, add your `*.pages.dev` origin to the Privy dashboard
